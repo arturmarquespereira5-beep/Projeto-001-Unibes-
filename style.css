@@ -1,0 +1,193 @@
+body {
+       background-color: #6fc8ebb2;
+       margin: 0%;
+       font-family: Georgia, 'Times New Roman', Times, serif;
+       font-size: 0,1px;
+}
+#menu{
+       background-color: rgba(68, 143, 187, 0.884);
+       width: 300px;
+       height: 1500px;
+       text-align: center;
+       box-shadow: rgb(8, 88, 158) 5px 5px 5px ;
+       margin-top: -20px;
+} 
+.logo{
+      margin-top: 70px;
+      width: 150px;
+      border-radius: 50%;
+      border: 6px double black;
+      box-shadow: 5px  5px  5px rgba(0, 0, 0, 0.308);
+}
+h1, h2,h3,p{
+font-size: 1.2 rem;
+font-family: "Nabla", system-ui self;
+font-optical-sizing: auto;
+color: #ffff;
+text-shadow: 5px 5px 5px rgba(0, 0, 0, 0.671);
+}
+
+
+
+
+.links1{
+      text-decoration: none;
+      color: rgb(0, 0, 0);
+      font-size: 2.0rem;
+      font-family: 'Times New Roman', Times, serif;
+      display: flex;
+      flex-direction: column;
+      padding: 1rem 0;
+      text-shadow: 5px 5px 5px rgba(0, 0, 0, 0.815);
+      transition: all 0.7s  ease-out;
+      text-shadow: 5px 5px 5px;
+
+}
+
+.links1:hover{
+      background-color: rgb(0, 99, 138);
+      color: rgb(37, 129, 209);
+      font-size: 2.5 rem;
+      font-weight: bold;
+}
+
+
+
+.links2:hover{
+      background-color: rgb(0, 99, 138);
+      color: rgb(37, 129, 209);
+      font-size: 2.5rem;
+      font-weight: bold;
+}
+header{
+      float: left;
+   }
+
+#info1{
+      background-color: rgb(50, 88, 160);
+      margin: 1rem 1rem 0.5rem 21rem;
+      padding: 1rem;
+      border-radius: 0.5rem;
+      box-shadow: 5px 5px 5px rgb(18, 122, 241);
+      
+
+}
+
+#info2{
+      background-color: rgba(11, 110, 197, 0.692);
+      margin: 1rem 1rem 0.5rem 1rem;
+      padding: 0.5rem;
+       width: 300px;
+      height: 200px;
+      border-radius: 1rem;
+      box-shadow: 5px 5px 5px rgba(37, 145, 233, 0.76);
+}
+
+ #info3{
+       background-color: rgba(11, 110, 197, 0.692);
+      margin: 1rem 1rem 0.5rem 1rem;
+      padding: 0.5rem;
+       width: 300px;
+      height: 200px;
+      border-radius: 1rem;
+      box-shadow: 5px 5px 5px rgba(37, 145, 233, 0.76);
+      
+}
+#info4{
+       background-color: rgba(11, 110, 197, 0.692);
+      margin: 1rem 1rem 0.5rem 1rem;
+      padding: 0.5rem;
+       width: 300px;
+      height: 200px;
+      border-radius: 1rem;
+      box-shadow: 5px 5px 5px rgba(37, 145, 233, 0.76);
+      
+            }
+ #info5{
+       background-color: rgba(11, 110, 197, 0.692);
+      margin: 1rem 1rem 0.5rem 1rem;
+      padding: 0.5rem;
+       width: 300px;
+      height: 200px;
+      border-radius: 1rem;
+      box-shadow: 5px 5px 5px rgba(37, 145, 233, 0.76);
+    
+            }
+#info6{
+       background-color: rgba(11, 110, 197, 0.692);
+      margin: 1rem 1rem 0.5rem 1rem;
+      padding: 0.5rem;
+       width: 300px;
+      height: 200px;
+      border-radius: 1rem;
+      box-shadow: 5px 5px 5px rgba(37, 145, 233, 0.76);
+    
+            }
+#info7{
+       background-color: rgba(11, 110, 197, 0.692);
+      margin: 1rem 1rem 0.5rem 1rem;
+      padding: 0.5rem;
+       width: 300px;
+      height: 200px;
+      border-radius: 1rem;
+      box-shadow: 5px 5px 5px rgba(37, 145, 233, 0.76);
+    
+            }
+#info8{
+       background-color: rgba(11, 110, 197, 0.692);
+      margin: 1rem 1rem 0.5rem 1rem;
+      padding: 0.5rem;
+       width: 300px;
+      height: 200px;
+      border-radius: 1rem;
+      box-shadow: 5px 5px 5px rgba(37, 145, 233, 0.76);
+  
+            }
+#info9{
+       background-color: rgba(11, 110, 197, 0.692);
+      margin: 1rem 1rem 0.5rem 1rem;
+      padding: 0.5rem;
+       width: 300px;
+      height: 200px;
+      border-radius: 1rem;
+      box-shadow: 5px 5px 5px rgba(37, 145, 233, 0.76);
+  
+            }
+    
+#conteudo{
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 25px;
+      
+    
+}
+
+#footer {
+      background-color: aqua;
+      color: rgb(0, 0, 0);
+      font-size: 1.6 rem;
+      font-family: sans-serif;
+      text-align: center;
+      clear: both;
+      padding: 0.3rem;
+}
+.links3 {
+      background-color: rgb(0, 128, 255);
+      margin: 0.6rem;
+      margin-top: 1rem;
+      margin-right: 1rem;
+      margin-bottom: 1rem;
+      margin-left: 21rem;
+      padding: 1rem;
+      border-radius: 1rem;
+      display: flex;
+      justify-content: space-evenly;
+}
+.links3 a{
+      text-decoration: none;
+      font-weight: 600;
+      font-family: sans-serif;
+      color: rgb(0, 0, 0);
+}
+     
